@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dear Naija Bride · The Brides’ Masterclass 2.0 · Mivia Events</title>
+<link rel="icon" href="/dearnaijabride/img/favicon.svg">
+<meta property="og:title" content="Dear Naija Bride · The Brides’ Masterclass 2.0">
+<meta property="og:description" content="A live online masterclass, a planning toolkit and a community of brides. Saturday 30 January 2027, live on Zoom.">
+<meta name="description" content="Dear Naija Bride, breathe. A live online masterclass, a planning toolkit and a community of brides planning alongside you. Saturday 30 January 2027, live on Zoom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Pinyon+Script&family=Jost:wght@300;400;500;600&display=swap">
+<style>
+:root{
+  --petal:#FCF3F0; --blush:#F6E3DE; --blush2:#EFD3CC; --white:#FFFDFB;
+  --rose:#B5677A; --rosed:#8E4A5A; --wine:#5E2E3A;
+  --gold:#CDA562; --goldd:#87602B; --line:rgba(142,74,90,.2); --gline:rgba(205,165,98,.6);
+  --ink:#3B2A2F; --soft:#6B575C; --mute:#8C7378;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--petal);color:var(--ink);font:300 17px/1.7 'Jost',Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.dis{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;margin:0;letter-spacing:-.01em}
+p,ul,ol,figure,blockquote{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+.script{font-family:'Pinyon Script',cursive;font-weight:400;letter-spacing:0}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
+.kick{font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--goldd)}
+h2{font-size:clamp(34px,4.4vw,54px);line-height:1.08}
+h2 em{font-style:italic;color:var(--rosed)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 30px;background:var(--gold);color:#2E2024;text-decoration:none;font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--gold);border-radius:2px;transition:background .25s,color .25s;text-align:center}
+.btn:hover{background:transparent;color:var(--goldd)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#2E2024}
+.btn.gold:hover{background:transparent;color:var(--goldd)}
+.btn.line{background:transparent;color:var(--goldd);border-color:var(--gold)}
+.btn.line:hover{background:var(--gold);color:#2E2024;border-color:var(--gold)}
+.foil{background:linear-gradient(100deg,#A9783A 0%,#D2A863 35%,#A47233 60%,#CFA45F 85%);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.btn[aria-disabled="true"]{pointer-events:none;opacity:.45}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
+.sec{padding-block:clamp(72px,10vw,128px)}
+
+/* ---------- nav + hero ---------- */
+.hero{background:var(--blush);position:relative;overflow:hidden;isolation:isolate}
+.hero::after{content:"";position:absolute;inset:18px;border:1px solid var(--line);pointer-events:none;z-index:-1}
+nav{display:flex;gap:20px;justify-content:space-between;align-items:center;padding-block:34px 0}
+.brand{display:flex;flex-direction:column;line-height:1;text-decoration:none}
+.brand .script{font-size:36px;color:var(--rosed)}
+.brand small{font-size:10px;letter-spacing:.36em;text-transform:uppercase;color:var(--mute);margin-top:6px;padding-left:3px}
+.navl{display:flex;align-items:center;gap:30px;font-size:14px}
+.navl a:not(.btn){text-decoration:none;color:var(--soft)}
+.navl a:not(.btn):hover{color:var(--rosed)}
+.navl .btn{padding:13px 20px;font-size:11px}
+.heroin{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(40px,6vw,80px);align-items:center;padding-block:clamp(48px,6vw,80px) clamp(80px,9vw,120px)}
+.copy{display:flex;flex-direction:column;gap:26px}
+.hero h1{font-size:clamp(44px,4.9vw,70px);line-height:1.02;font-weight:500}
+.hero h1 .script{display:block;font-size:.78em;line-height:1.15;color:var(--rose);margin-bottom:4px}
+.lead{font-size:19px;color:var(--soft);max-width:520px}
+.when{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;border-block:1px solid var(--line)}
+.when div{padding:14px 26px 14px 0;margin-right:26px;border-right:1px solid var(--line)}
+.when div:last-child{border-right:0;margin-right:0;padding-right:0}
+.when span{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.when b{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:19px;line-height:1.3}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.count{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.count .lbl{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+#cd{display:flex;gap:8px}
+#cd b{display:flex;flex-direction:column;align-items:center;min-width:60px;padding:9px 6px 8px;background:var(--white);border:1px solid var(--gline);font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:26px;line-height:1}
+#cd b small{font-family:'Jost',Arial,sans-serif;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:6px}
+
+.visual{position:relative;padding-bottom:70px}
+.arch{width:84%;margin-left:auto;aspect-ratio:4/5;border-radius:999px 999px 6px 6px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(94,46,58,.55)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:42% 50%}
+.archframe{position:absolute;top:-14px;right:-14px;width:84%;aspect-ratio:4/5;border:1px solid var(--gline);border-radius:999px 999px 10px 10px;pointer-events:none}
+.letter{position:absolute;left:0;bottom:0;width:68%;background:var(--white);padding:30px 28px 34px;transform:rotate(-3deg);box-shadow:0 26px 50px -20px rgba(94,46,58,.4);animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
+.letter::before{content:"";position:absolute;inset:8px;border:1px solid rgba(166,124,60,.4);pointer-events:none}
+.letter .script{font-size:31px;line-height:1;color:var(--rose)}
+.letter p{font-size:15px;line-height:1.6;color:var(--soft);margin-top:12px}
+.letter .sig{font-size:30px;margin-top:14px}
+.letter .sm{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--goldd);margin-top:0}
+.seal{position:absolute;right:-22px;bottom:-26px;width:84px;height:84px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#DB97A6,#B5677A 58%,#86414F);box-shadow:0 8px 16px rgba(94,46,58,.35),inset 0 0 0 6px rgba(255,255,255,.08),inset 0 -6px 10px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;transform:rotate(8deg)}
+.seal::before{content:"";position:absolute;inset:9px;border-radius:50%;border:1px dashed rgba(255,243,236,.45)}
+.seal span{font-family:'Pinyon Script',cursive;font-size:40px;color:#FFF3EC;margin-top:4px}
+@keyframes rise{from{opacity:0;transform:translateY(40px) rotate(-3deg)}}
+
+/* ---------- marquee ---------- */
+.strip{background:var(--wine);color:#F3D9D2;overflow:hidden;white-space:nowrap;padding:16px 0;font-size:12px;letter-spacing:.32em;text-transform:uppercase}
+.strip div{display:inline-block;animation:slide 46s linear infinite}
+.strip span{margin:0 22px}
+.strip i{font-style:normal;color:var(--gold)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- inside the envelope (menu card) ---------- */
+.inside{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,80px);align-items:stretch}
+.inside figure{position:relative}
+.inside figure img{width:100%;height:100%;min-height:420px;object-fit:cover;object-position:50% 45%}
+.inside figcaption{position:absolute;left:-1px;bottom:28px;background:var(--petal);padding:12px 20px 10px 0}
+.inside figcaption .script{font-size:34px;line-height:1;color:var(--rosed)}
+.menu{background:var(--white);padding:clamp(34px,5vw,60px) clamp(24px,5vw,60px);outline:1px solid var(--gline);outline-offset:-12px;text-align:center}
+.menu .kick{display:block}
+.menu h2{margin-top:14px}
+.menu .sub{color:var(--soft);margin:14px auto 0;max-width:440px}
+.menu ol{list-style:none;padding:0;margin-top:34px;display:flex;flex-direction:column}
+.menu li{padding:20px 0;border-top:1px solid var(--line)}
+.menu li .n{display:block;font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:15px;color:var(--goldd)}
+.menu li h3{font-size:23px;line-height:1.25;margin-top:2px}
+.menu li p{font-size:15px;color:var(--soft);margin-top:4px}
+
+/* ---------- promise ---------- */
+.promise{background:var(--white)}
+.promise .in{max-width:860px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
+.promise .mark{font-family:'Bodoni Moda',Georgia,serif;font-size:110px;line-height:.6;color:var(--blush2);height:44px}
+.promise blockquote{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:clamp(25px,3vw,36px);line-height:1.4;color:var(--wine)}
+.promise .script{font-size:40px;line-height:1;color:var(--rose)}
+
+/* ---------- community ---------- */
+.shead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px 60px;align-items:end;margin-bottom:52px}
+.shead .kick{display:block;margin-bottom:14px}
+.shead p.sub{color:var(--soft)}
+.tiers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.tier{background:var(--white);border:1px solid var(--line);display:flex;flex-direction:column}
+.tier .ph{height:220px;overflow:hidden}
+.tier .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.tier .bd{padding:clamp(28px,4vw,44px);display:flex;flex-direction:column;gap:16px;flex:1}
+.tier h3{font-size:30px;line-height:1.15}
+.tier .lede{color:var(--soft)}
+.tier ul{list-style:none;padding:0;display:flex;flex-direction:column}
+.tier li{padding:11px 0 11px 28px;border-top:1px solid var(--line);position:relative;font-size:16px}
+.tier li::before{content:"";position:absolute;left:0;top:23px;width:14px;height:1px;background:var(--rose)}
+.tier .btn{margin-top:auto;align-self:flex-start}
+.tier.inner{background:var(--blush);border:1px solid var(--gold);outline:1px solid var(--gline);outline-offset:-10px;position:relative}
+.tier.inner .bd{padding-top:clamp(40px,5vw,56px)}
+.tier.inner h3{font-size:38px}
+.tag{position:absolute;top:-14px;left:clamp(28px,4vw,44px);background:var(--wine);color:#FFF6F2;font-size:10px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;padding:7px 14px}
+
+/* ---------- seats (RSVP cards) ---------- */
+.seats{background:var(--blush)}
+.seats .head{text-align:center;max-width:720px;margin:0 auto}
+.seats .head .kick{display:block;margin-bottom:14px}
+.seats .head p{color:var(--soft);margin-top:16px}
+.passes{display:grid;grid-template-columns:repeat(2,minmax(0,400px));justify-content:center;gap:28px;margin-top:56px;align-items:start}
+.pass{background:var(--white);text-align:center;position:relative;box-shadow:0 30px 60px -36px rgba(94,46,58,.45)}
+.pass .top{padding:40px 34px 30px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.pass .rsvp{font-size:30px;line-height:1;color:var(--rose)}
+.pass .price{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:62px;line-height:1;margin-top:10px}
+.pass .was{font-size:17px;color:var(--mute);text-decoration:line-through;min-height:26px}
+.pass .note{color:var(--soft);font-size:15px}
+.pass .stub{border-top:2px dashed var(--blush2);padding:24px 34px 32px;display:flex;flex-direction:column;gap:14px;position:relative}
+.pass .stub::before,.pass .stub::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--blush)}
+.pass .stub::before{left:-12px}.pass .stub::after{right:-12px}
+.pass .stub span{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute)}
+.pass.best{outline:1px solid var(--gold);outline-offset:-10px}
+.pass .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--gold);color:#2E2024;font-size:10px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;padding:7px 14px}
+.pass.closed .price,.pass.closed .rsvp{opacity:.45}
+.pay{margin-top:28px;text-align:center;font-size:14px;color:var(--mute)}
+
+/* ---------- host ---------- */
+.host{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(40px,7vw,96px);align-items:center}
+.mount{position:relative;background:var(--white);padding:16px;box-shadow:0 30px 60px -36px rgba(94,46,58,.4);transform:rotate(1.5deg);max-width:420px;width:100%;margin-inline:auto}
+.mount img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.mount i{position:absolute;width:34px;height:34px;background:var(--blush2)}
+.mount i:nth-child(1){top:4px;left:4px;clip-path:polygon(0 0,100% 0,0 100%)}
+.mount i:nth-child(2){top:4px;right:4px;clip-path:polygon(0 0,100% 0,100% 100%)}
+.mount i:nth-child(3){bottom:4px;left:4px;clip-path:polygon(0 0,100% 100%,0 100%)}
+.mount i:nth-child(4){bottom:4px;right:4px;clip-path:polygon(100% 0,100% 100%,0 100%)}
+.host .txt{display:flex;flex-direction:column;gap:18px}
+.host .txt p{color:var(--soft)}
+.host .txt .script{font-size:42px;line-height:1;color:var(--rose)}
+
+/* ---------- co-hosts (sealed envelopes) ---------- */
+.cohosts{background:var(--white)}
+.cohosts .head{text-align:center;max-width:760px;margin:0 auto}
+.cohosts .head .kick{display:block;margin-bottom:14px}
+.cohosts .head p{color:var(--soft);margin-top:16px}
+.envs{display:grid;grid-template-columns:repeat(2,minmax(0,380px));justify-content:center;gap:clamp(28px,5vw,56px);margin-top:56px}
+.envc{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.env{position:relative;width:100%;aspect-ratio:3/2;background:var(--blush);border:1px solid var(--line);margin-bottom:20px;overflow:hidden}
+.env::before{content:"";position:absolute;inset:0 0 auto 0;height:62%;background:var(--blush2);clip-path:polygon(0 0,100% 0,50% 100%)}
+.env::after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(to top right,transparent 49.5%,rgba(142,74,90,.08) 50%) left/50% 100% no-repeat,linear-gradient(to top left,transparent 49.5%,rgba(142,74,90,.08) 50%) right/50% 100% no-repeat}
+.env .seal{position:absolute;left:50%;top:62%;right:auto;bottom:auto;width:70px;height:70px;margin:-35px 0 0 -35px;transform:rotate(-6deg);z-index:1}
+.env .seal span{font-family:'Bodoni Moda',Georgia,serif;font-size:30px;margin:0}
+.envc h3{font-size:28px}
+.envc p.d{color:var(--soft);font-size:15px;max-width:320px}
+
+/* ---------- faq ---------- */
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(32px,6vw,80px);align-items:start}
+.faq .head{position:sticky;top:40px}
+.faq .head .kick{display:block;margin-bottom:14px}
+.faq .head p{color:var(--soft);margin-top:16px}
+details{border-top:1px solid var(--line);padding:22px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:'Bodoni Moda',Georgia,serif;font-size:21px;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--rose);font-family:'Jost',Arial,sans-serif;font-weight:300;font-size:28px;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--soft)}
+
+/* ---------- final + footer ---------- */
+.final{background:var(--blush);text-align:center;position:relative;overflow:hidden}
+.final .in{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:22px;align-items:center}
+.trio{display:flex;justify-content:center;align-items:flex-end;gap:14px;margin-bottom:18px}
+.trio img{width:120px;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 4px 4px}
+.trio img:nth-child(2){width:150px}
+.final .script{font-size:clamp(46px,6vw,70px);line-height:1;color:var(--rose)}
+.final .meta{letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:var(--soft)}
+.final .wa{color:var(--rosed);font-size:15px}
+footer{background:var(--wine);color:#E8C9C4}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;padding-block:28px;font-size:14px}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:none}
+.dock .btn{display:flex;width:100%;box-shadow:0 14px 30px rgba(94,46,58,.35)}
+
+/* ---------- tablet ---------- */
+@media (max-width:980px){
+  .navl a:not(.btn){display:none}
+  .heroin,.inside,.host,.faq,.shead{grid-template-columns:minmax(0,1fr)}
+  .visual{max-width:520px;width:100%;margin:0 auto}
+  .tiers{grid-template-columns:minmax(0,1fr)}
+  .faq .head{position:static}
+  .inside figure{max-width:520px;width:100%;margin:0 auto}
+}
+/* ---------- phone ---------- */
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero::after{inset:10px}
+  nav{padding-top:26px}
+  .brand .script{font-size:30px}
+  .navl .btn{padding:11px 14px;font-size:10px;letter-spacing:.16em}
+  .heroin{padding-block:36px 84px;gap:44px}
+  .copy{gap:22px}
+  .hero h1{font-size:44px}
+  .lead{font-size:17px}
+  .when{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+  .when div{padding:12px 12px 12px 0;margin-right:12px}
+  .when div:nth-child(2){border-right:0;margin-right:0}
+  .when div:nth-child(3){grid-column:1/-1;border-top:1px solid var(--line)}
+  .when b{font-size:17px}
+  .ctas .btn{width:100%}
+  #cd b{min-width:0;flex:1;font-size:22px}
+  #cd{width:100%}
+  .visual{padding-bottom:110px}
+  .arch{width:86%}
+  .archframe{width:86%;top:-10px;right:-8px}
+  .letter{width:80%;padding:24px 22px 28px}
+  .letter .script{font-size:30px}
+  .letter p{font-size:14px}
+  .seal{width:70px;height:70px;right:-14px;bottom:-22px}
+  .seal span{font-size:34px}
+  .inside figure img{aspect-ratio:4/3;min-height:0;height:auto}
+  .menu{outline-offset:-8px}
+  .menu li h3{font-size:21px}
+  .promise .mark{font-size:84px;height:34px}
+  .shead{margin-bottom:40px}
+  .tier .ph{height:200px}
+  .tier.inner h3{font-size:32px}
+  .tier .btn{align-self:stretch}
+  .passes{grid-template-columns:minmax(0,1fr);gap:40px}
+  .pass .price{font-size:54px}
+  .pass .rsvp{font-size:25px}
+  .archframe{right:0}
+  .pass .top{padding:38px 24px 26px}
+  .pass .stub{padding:22px 24px 28px}
+  .envs{grid-template-columns:minmax(0,1fr);gap:48px}
+  .mount{max-width:300px}
+  .trio img{width:84px}.trio img:nth-child(2){width:104px}
+  .final .btn{width:100%}
+  footer .wrap{flex-direction:column;padding-bottom:96px}
+  .dock{display:block}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="wrap">
+<nav>
+<a class="brand" href="#top" id="top"><span class="script">Dear Naija Bride</span><small>by Mivia Events</small></a>
+<div class="navl"><a href="#inside">Inside</a><a href="#circle">Community</a><a href="#faq">Questions</a><a class="btn" href="#seats">Grab your seat</a></div>
+</nav>
+<div class="heroin">
+<div class="copy">
+<p class="kick">The Brides’ Masterclass 2.0</p>
+<h1><span class="script foil">Dear Naija Bride,</span>breathe. Here’s exactly where to start.</h1>
+<p class="lead">Know what to book, when to book it, and what can wait. A live online masterclass, a planning toolkit and a community of brides planning alongside you.</p>
+<div class="when"><div><span>Date</span><b>Sat 30 Jan 2027</b></div><div><span>Time</span><b>12pm WAT · 11am UK</b></div><div><span>Where</span><b>Live on Zoom</b></div></div>
+<div class="ctas"><a class="btn" href="#seats">Grab your seat · <span class="cta-price">₦10,000</span></a><a class="btn line" href="#circle">Join the community</a></div>
+<div class="count" aria-live="polite"><span class="lbl" id="cdLabel">Seats open in</span><span id="cd"></span></div>
+</div>
+<div class="visual">
+<div class="archframe" aria-hidden="true"></div>
+<div class="arch"><img src="/dearnaijabride/img/ring.jpg" alt="Close-up of a bride’s hand wearing a diamond engagement ring"></div>
+<div class="letter" aria-hidden="true">
+<p class="script foil">Dear Naija Bride,</p>
+<p>You said yes, and now everyone has an opinion. Venue, budget, aso-ebi, vendors, family. Let’s take it one step at a time, together.</p>
+<p class="script sig">Olivia</p>
+<p class="sm">Mivia Events</p>
+<div class="seal"><span>M</span></div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<div class="strip" aria-hidden="true"><div id="strip"></div></div>
+
+<section class="sec" id="inside"><div class="wrap inside">
+<figure><img src="/dearnaijabride/img/hands.jpg" alt="Black and white photo of a couple holding hands, her engagement ring catching the light"><figcaption><span class="script">your toolkit</span></figcaption></figure>
+<div class="menu">
+<span class="kick">Inside the envelope</span>
+<h2>The Brides’ Masterclass 2.0</h2>
+<p class="sub">Two hours that save you months of guesswork, and a toolkit you’ll use until your big day.</p>
+<ol id="gifts"></ol>
+</div>
+</div></section>
+
+<section class="sec promise"><div class="wrap in">
+<p class="kick">A promise</p>
+<blockquote>We won’t plan your wedding in two hours. We’ll give you the roadmap, the tools and the confidence to plan it beautifully, your way.</blockquote>
+<p class="script">Olivia &amp; the Mivia team</p>
+</div></section>
+
+<section class="sec" id="circle"><div class="wrap">
+<div class="shead"><div><span class="kick">The community</span><h2>The free community gets tips. The Inner Circle gets <em>the tools, the support and the sisterhood.</em></h2></div><p class="sub">Every bride is welcome in the free group. Your seat at the masterclass opens the door to the Inner Circle.</p></div>
+<div class="tiers">
+<div class="tier">
+<div class="bd"><p class="kick">Free · on WhatsApp</p><h3>Dear Naija Bride Community</h3><p class="lede">Open to every bride-to-be.</p>
+<ul><li>Weekly planning tips</li><li>Vendor spotlights</li><li>Early news on masterclasses and events</li></ul>
+<a class="btn line" data-link="whatsapp" href="#circle">Join for free</a></div>
+</div>
+<div class="tier inner"><span class="tag">Seat holders only</span>
+<div class="bd"><p class="kick">Included with your seat</p><h3 class="foil">The Inner Circle</h3><p class="lede">Everything in the community, plus:</p>
+<ul><li>Weekly Q&amp;A with the Mivia team</li><li><span data-discount>[X]</span>% off Mivia’s planning packages</li><li>Exclusive vendor discounts</li><li>Masterclass replay, templates &amp; planners</li><li>Brides planning alongside you</li></ul>
+<a class="btn" href="#seats">Join the Inner Circle</a></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec seats" id="seats"><div class="wrap">
+<div class="head"><span class="kick">Your seat</span><h2>Grab your seat before the price goes up</h2><p>Seats open 1 January 2027. The early-bird price runs for the first week only. Every seat includes the live masterclass, replay, toolkit and the Inner Circle.</p></div>
+<div class="passes">
+<div class="pass best" id="passEarly"><span class="badge">Save ₦5,000</span>
+<div class="top"><p class="kick">Early bird · 1–7 January 2027</p><p class="script rsvp">kindly reply by 7 January</p><p class="price foil">₦10,000</p><p class="was">₦15,000</p><p class="note">Lock in the best price before 8 January 2027.</p></div>
+<div class="stub"><span>Admit one bride</span><a class="btn" data-link="earlyBird" href="#seats">Grab my early-bird seat</a></div>
+</div>
+<div class="pass" id="passReg">
+<div class="top"><p class="kick">Regular · from 8 January 2027</p><p class="script rsvp">kindly reply by 29 January</p><p class="price">₦15,000</p><p class="was"></p><p class="note">Standard seat for one bride.</p></div>
+<div class="stub"><span>Admit one bride</span><a class="btn line" data-link="regular" href="#seats">Grab my seat</a></div>
+</div>
+</div>
+<p class="pay">Secure payment by card, bank transfer or USSD. Your Zoom link and Inner Circle invite appear on screen the moment you pay.</p>
+</div></section>
+
+<section class="sec"><div class="wrap host">
+<div class="mount"><i></i><i></i><i></i><i></i><img src="/dearnaijabride/img/olivia.jpg" alt="Illustration of Olivia of Mivia Events"></div>
+<div class="txt"><p class="kick">Hosted by</p><h2>Olivia of Mivia</h2>
+<p>Olivia and the Mivia Events team are behind weddings and celebrations across Nigeria, from traditional ceremonies and white weddings to destination celebrations. Everything we share in Dear Naija Bride comes from planning real weddings together. [Add a line about the team’s experience: weddings planned, years in business.]</p>
+<p class="script">Olivia</p></div>
+</div></section>
+
+<section class="sec cohosts"><div class="wrap">
+<div class="head"><span class="kick">And that’s not all</span><h2>Two special co-hosts, <em>revealed soon</em></h2><p>An event planner and a venue stylist are joining us for the masterclass. We’ll unveil them one by one as we get closer to 30 January 2027. Follow @dearnaijabride &amp; @miviaevents on all social media so you don’t miss the reveal.</p></div>
+<div class="envs">
+<div class="envc"><div class="env" aria-hidden="true"><div class="seal"><span>?</span></div></div><p class="kick">Co-host · Event planner</p><h3>Revealed soon</h3><p class="d">Bringing tips from real weddings on planning, timelines and vendors.</p></div>
+<div class="envc"><div class="env" aria-hidden="true"><div class="seal"><span>?</span></div></div><p class="kick">Co-host · Venue stylist</p><h3>Revealed soon</h3><p class="d">Sharing how to choose and style a venue that fits your vision.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="faq"><div class="wrap faq">
+<div class="head"><span class="kick">Questions</span><h2>Brides often ask</h2><p>Can’t find your answer? Send us a message on Instagram <span data-insta>[@handle]</span>.</p></div>
+<div id="faqs"></div>
+</div></section>
+
+<section class="sec final"><div class="wrap in">
+<p class="script foil">Dear Naija Bride,</p>
+<h2>your love story deserves a beautiful plan.</h2>
+<p class="meta">Saturday · 30 January 2027 · 12pm WAT · Live on Zoom</p>
+<a class="btn" href="#seats">Grab your seat</a>
+<a class="wa" data-link="whatsapp" href="#circle">Or join the free community on WhatsApp</a>
+</div></section>
+
+<footer><div class="wrap"><p>© <span id="yr">2026</span> Mivia Events · Dear Naija Bride is a programme by Mivia Events</p><p>Instagram <span data-insta>[@handle]</span> · <span data-email>[email]</span></p></div></footer>
+<div class="dock"><a class="btn" href="#seats">Grab your seat · <span class="cta-price">₦10,000</span></a></div>
+
+<script>
+{
+/* ===== EDIT YOUR DETAILS HERE ===== */
+const LINKS = {
+  earlyBird: '',   // payment link for the ₦10,000 early-bird seat (Selar or Paystack)
+  regular: '',     // payment link for the ₦15,000 seat
+  whatsapp: ''     // free WhatsApp community invite link
+};
+const DISCOUNT = '';                       // e.g. '10' for 10% off planning packages
+const INSTAGRAM = '@miviaevents';
+const EMAIL = 'miviaevents@gmail.com';
+/* ================================== */
+
+const OPEN = new Date('2027-01-01T00:00:00+01:00');
+const EARLY_END = new Date('2027-01-07T23:59:59+01:00');
+const EVENT = new Date('2027-01-30T12:00:00+01:00');
+const gifts = [
+  ['Your 2027 planning roadmap', 'A month-by-month plan from engagement to wedding day.'],
+  ['Budget template', 'Know where every naira goes before you start booking.'],
+  ['Vendor checklist & aso-ebi planner', 'Who to book, when, and how to run aso-ebi without the stress.'],
+  ['Exclusive vendor discounts', 'Partner deals worth more than your seat.'],
+  ['Live Q&A + replay', 'Bring your questions, and rewatch the session anytime.']
+];
+const pct = DISCOUNT || '[X]';
+const faqs = [
+  ['Will you plan my wedding during the class?', 'No. The masterclass gives you the roadmap and tools to plan with confidence. If you’d like personal help from our team, Inner Circle brides get ' + pct + '% off Mivia’s planning packages.'],
+  ['Is there a replay?', 'Yes. Everyone with a seat gets the replay, so you can rewatch at your own pace.'],
+  ['How do I join on the day?', 'Straight after payment you’ll see your Zoom registration link and your Inner Circle WhatsApp invite. Register on Zoom and it emails you your join link and reminders.'],
+  ['I’m in the UK. Can I join?', 'Absolutely. The session runs 11am – 1pm UK time, and you can pay with a UK card.'],
+  ['When do seats go on sale?', 'Seats open on 1 January 2027. The early-bird price of ₦10,000 runs for the first week only, until 7 January 2027. From 8 January 2027, seats are ₦15,000.'],
+  ['Is my seat refundable?', 'Seats are non-refundable but transferable. You can pass your spot to another bride.']
+];
+const strip = ['Planning roadmap', 'Budget template', 'Vendor checklist', 'Aso-ebi planner', 'Live Q&A', 'Replay access', 'The Inner Circle'];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const roman = ['i','ii','iii','iv','v'];
+
+document.getElementById('gifts').innerHTML = gifts.map(([t, d], n) => '<li><span class="n">' + roman[n] + '.</span><h3>' + esc(t) + '</h3><p>' + esc(d) + '</p></li>').join('');
+document.getElementById('faqs').innerHTML = faqs.map(([q, a], n) => '<details' + (n === 0 ? ' open' : '') + '><summary>' + esc(q) + '</summary><p>' + esc(a) + '</p></details>').join('');
+const row = strip.map(s => '<span>' + esc(s) + '</span><i>·</i>').join('');
+document.getElementById('strip').innerHTML = row + row;
+for (const a of document.querySelectorAll('[data-link]')) { const u = LINKS[a.dataset.link]; if (u) { a.href = u; if (a.dataset.link === 'whatsapp') { a.target = '_blank'; a.rel = 'noopener'; } } }
+if (DISCOUNT) for (const s of document.querySelectorAll('[data-discount]')) s.textContent = DISCOUNT;
+for (const s of document.querySelectorAll('[data-insta]')) s.textContent = INSTAGRAM || '[@handle]';
+for (const s of document.querySelectorAll('[data-email]')) s.textContent = EMAIL || '[email]';
+
+/* After 7 January the early-bird card closes and the regular seat takes the lead */
+function prices(now) {
+  if (now <= EARLY_END) return;
+  const e = document.getElementById('passEarly'), r = document.getElementById('passReg');
+  e.classList.remove('best'); e.classList.add('closed');
+  e.querySelector('.badge').textContent = 'Early bird closed';
+  const eb = e.querySelector('.btn'); eb.textContent = 'Early bird has ended'; eb.setAttribute('aria-disabled', 'true'); eb.removeAttribute('href');
+  r.classList.add('best'); r.querySelector('.btn').classList.remove('line');
+  for (const p of document.querySelectorAll('.cta-price')) p.textContent = '₦15,000';
+}
+const cd = document.getElementById('cd'), lbl = document.getElementById('cdLabel');
+const pad = n => String(n).padStart(2, '0');
+function clock() {
+  const now = new Date();
+  prices(now);
+  if (now > EVENT) { lbl.textContent = 'Replay available for seat holders'; cd.innerHTML = ''; return; }
+  let target = OPEN;
+  if (now >= OPEN) { target = EARLY_END; lbl.textContent = 'Early-bird price ends in'; }
+  if (now > EARLY_END) { target = EVENT; lbl.textContent = 'Masterclass goes live in'; }
+  let s = Math.max(0, Math.floor((target - now) / 1000));
+  const d = Math.floor(s / 86400); s %= 86400;
+  const h = Math.floor(s / 3600); s %= 3600;
+  const m = Math.floor(s / 60); s %= 60;
+  cd.innerHTML = [[d, 'days'], [h, 'hrs'], [m, 'mins'], [s, 'secs']].map(([v, u]) => '<b>' + pad(v) + '<small>' + u + '</small></b>').join('');
+}
+clock(); setInterval(clock, 1000);
+document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
