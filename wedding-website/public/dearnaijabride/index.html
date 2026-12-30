@@ -10,7 +10,7 @@
 <meta name="description" content="Dear Naija Bride, breathe. A live online masterclass, a planning toolkit and a community of brides planning alongside you. Saturday 30 January 2027, live on Zoom.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Pinyon+Script&family=Jost:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Jost:wght@300;400;500;600&display=swap">
 <style>
 :root{
   --petal:#FCF3F0; --blush:#F6E3DE; --blush2:#EFD3CC; --white:#FFFDFB;
@@ -20,8 +20,8 @@
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;background:var(--petal);color:var(--ink);font:300 17px/1.7 'Jost',Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.dis{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;margin:0;letter-spacing:-.01em}
+body{margin:0;font-variant-numeric:lining-nums;background:var(--petal);color:var(--ink);font:300 17px/1.7 'Jost',Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.dis{font-family:'Playfair Display',Georgia,serif;font-weight:500;margin:0;letter-spacing:-.01em}
 p,ul,ol,figure,blockquote{margin:0}
 a{color:inherit}
 img{display:block;max-width:100%}
@@ -56,17 +56,22 @@ nav{display:flex;gap:20px;justify-content:space-between;align-items:center;paddi
 .copy{display:flex;flex-direction:column;gap:26px}
 .hero h1{font-size:clamp(44px,4.9vw,70px);line-height:1.02;font-weight:500}
 .hero h1 .script{display:block;font-size:.78em;line-height:1.15;color:var(--rose);margin-bottom:4px}
+.hero h1 .big{display:block;font-size:1.55em;line-height:1;font-weight:500;letter-spacing:-.02em}
+.hero h1 .rest{display:block;font-size:.52em;line-height:1.25;font-weight:400;margin-top:14px;letter-spacing:0}
+.inl{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:.18em}
+.inl:hover{color:var(--rosed)}
+.shead h2{font-size:clamp(30px,3.3vw,44px);line-height:1.18}
 .lead{font-size:19px;color:var(--soft);max-width:520px}
 .when{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;border-block:1px solid var(--line)}
 .when div{padding:14px 26px 14px 0;margin-right:26px;border-right:1px solid var(--line)}
 .when div:last-child{border-right:0;margin-right:0;padding-right:0}
 .when span{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
-.when b{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:19px;line-height:1.3}
+.when b{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:19px;line-height:1.3}
 .ctas{display:flex;flex-wrap:wrap;gap:14px}
 .count{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
 .count .lbl{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 #cd{display:flex;gap:8px}
-#cd b{display:flex;flex-direction:column;align-items:center;min-width:60px;padding:9px 6px 8px;background:var(--white);border:1px solid var(--gline);font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:26px;line-height:1}
+#cd b{display:flex;flex-direction:column;align-items:center;min-width:60px;padding:9px 6px 8px;background:var(--white);border:1px solid var(--gline);font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:26px;line-height:1}
 #cd b small{font-family:'Jost',Arial,sans-serif;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:6px}
 
 .visual{position:relative;padding-bottom:70px}
@@ -103,15 +108,15 @@ nav{display:flex;gap:20px;justify-content:space-between;align-items:center;paddi
 .menu .sub{color:var(--soft);margin:14px auto 0;max-width:440px}
 .menu ol{list-style:none;padding:0;margin-top:34px;display:flex;flex-direction:column}
 .menu li{padding:20px 0;border-top:1px solid var(--line)}
-.menu li .n{display:block;font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:15px;color:var(--goldd)}
+.menu li .n{display:block;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:15px;color:var(--goldd)}
 .menu li h3{font-size:23px;line-height:1.25;margin-top:2px}
 .menu li p{font-size:15px;color:var(--soft);margin-top:4px}
 
 /* ---------- promise ---------- */
 .promise{background:var(--white)}
 .promise .in{max-width:860px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
-.promise .mark{font-family:'Bodoni Moda',Georgia,serif;font-size:110px;line-height:.6;color:var(--blush2);height:44px}
-.promise blockquote{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:clamp(25px,3vw,36px);line-height:1.4;color:var(--wine)}
+.promise .mark{font-family:'Playfair Display',Georgia,serif;font-size:110px;line-height:.6;color:var(--blush2);height:44px}
+.promise blockquote{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(25px,3vw,36px);line-height:1.4;color:var(--wine)}
 .promise .script{font-size:40px;line-height:1;color:var(--rose)}
 
 /* ---------- community ---------- */
@@ -143,7 +148,7 @@ nav{display:flex;gap:20px;justify-content:space-between;align-items:center;paddi
 .pass{background:var(--white);text-align:center;position:relative;box-shadow:0 30px 60px -36px rgba(94,46,58,.45)}
 .pass .top{padding:40px 34px 30px;display:flex;flex-direction:column;align-items:center;gap:8px}
 .pass .rsvp{font-size:30px;line-height:1;color:var(--rose)}
-.pass .price{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:62px;line-height:1;margin-top:10px}
+.pass .price{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:62px;line-height:1;margin-top:10px}
 .pass .was{font-size:17px;color:var(--mute);text-decoration:line-through;min-height:26px}
 .pass .note{color:var(--soft);font-size:15px}
 .pass .stub{border-top:2px dashed var(--blush2);padding:24px 34px 32px;display:flex;flex-direction:column;gap:14px;position:relative}
@@ -179,7 +184,7 @@ nav{display:flex;gap:20px;justify-content:space-between;align-items:center;paddi
 .env::before{content:"";position:absolute;inset:0 0 auto 0;height:62%;background:var(--blush2);clip-path:polygon(0 0,100% 0,50% 100%)}
 .env::after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(to top right,transparent 49.5%,rgba(142,74,90,.08) 50%) left/50% 100% no-repeat,linear-gradient(to top left,transparent 49.5%,rgba(142,74,90,.08) 50%) right/50% 100% no-repeat}
 .env .seal{position:absolute;left:50%;top:62%;right:auto;bottom:auto;width:70px;height:70px;margin:-35px 0 0 -35px;transform:rotate(-6deg);z-index:1}
-.env .seal span{font-family:'Bodoni Moda',Georgia,serif;font-size:30px;margin:0}
+.env .seal span{font-family:'Playfair Display',Georgia,serif;font-size:30px;margin:0}
 .envc h3{font-size:28px}
 .envc p.d{color:var(--soft);font-size:15px;max-width:320px}
 
@@ -190,7 +195,7 @@ nav{display:flex;gap:20px;justify-content:space-between;align-items:center;paddi
 .faq .head p{color:var(--soft);margin-top:16px}
 details{border-top:1px solid var(--line);padding:22px 0}
 details:last-child{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:'Bodoni Moda',Georgia,serif;font-size:21px;line-height:1.35}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:'Playfair Display',Georgia,serif;font-size:21px;line-height:1.35}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";color:var(--rose);font-family:'Jost',Arial,sans-serif;font-weight:300;font-size:28px;line-height:1;transition:transform .3s}
 details[open] summary::after{transform:rotate(45deg)}
@@ -281,7 +286,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 <div class="heroin">
 <div class="copy">
 <p class="kick">The Brides’ Masterclass 2.0</p>
-<h1><span class="script foil">Dear Naija Bride,</span>breathe. Here’s exactly where to start.</h1>
+<h1><span class="script foil">Dear Naija Bride,</span><span class="big">breathe.</span><span class="rest">Here’s exactly where to start.</span></h1>
 <p class="lead">Know what to book, when to book it, and what can wait. A live online masterclass, a planning toolkit and a community of brides planning alongside you.</p>
 <div class="when"><div><span>Date</span><b>Sat 30 Jan 2027</b></div><div><span>Time</span><b>12pm WAT · 11am UK</b></div><div><span>Where</span><b>Live on Zoom</b></div></div>
 <div class="ctas"><a class="btn" href="#seats">Grab your seat · <span class="cta-price">₦10,000</span></a><a class="btn line" href="#circle">Join the community</a></div>
@@ -321,7 +326,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 </div></section>
 
 <section class="sec" id="circle"><div class="wrap">
-<div class="shead"><div><span class="kick">The community</span><h2>The free community gets tips. The Inner Circle gets <em>the tools, the support and the sisterhood.</em></h2></div><p class="sub">Every bride is welcome in the free group. Your seat at the masterclass opens the door to the Inner Circle.</p></div>
+<div class="shead"><div><span class="kick">The community</span><h2>The <a class="inl" data-link="whatsapp" href="#circle">free community</a> gets tips. The <a class="inl" href="#seats">Inner Circle</a> gets <em>the tools, the support and the sisterhood.</em></h2></div><p class="sub">Every bride is welcome in the free group. Your seat at the masterclass opens the door to the Inner Circle.</p></div>
 <div class="tiers">
 <div class="tier">
 <div class="bd"><p class="kick">Free · on WhatsApp</p><h3>Dear Naija Bride Community</h3><p class="lede">Open to every bride-to-be.</p>
@@ -354,12 +359,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 <section class="sec"><div class="wrap host">
 <div class="mount"><i></i><i></i><i></i><i></i><img src="/dearnaijabride/img/olivia.jpg" alt="Illustration of Olivia of Mivia Events"></div>
 <div class="txt"><p class="kick">Hosted by</p><h2>Olivia of Mivia</h2>
-<p>Olivia and the Mivia Events team are behind weddings and celebrations across Nigeria, from traditional ceremonies and white weddings to destination celebrations. Everything we share in Dear Naija Bride comes from planning real weddings together. [Add a line about the team’s experience: weddings planned, years in business.]</p>
+<p>Olivia and the Mivia Events team are behind weddings and celebrations across Nigeria, from traditional ceremonies and white weddings to destination celebrations. Everything we share in Dear Naija Bride comes from planning real weddings together.</p>
 <p class="script">Olivia</p></div>
 </div></section>
 
 <section class="sec cohosts"><div class="wrap">
-<div class="head"><span class="kick">And that’s not all</span><h2>Two special co-hosts, <em>revealed soon</em></h2><p>An event planner and a venue stylist are joining us for the masterclass. We’ll unveil them one by one as we get closer to 30 January 2027. Follow @dearnaijabride &amp; @miviaevents on all social media so you don’t miss the reveal.</p></div>
+<div class="head"><span class="kick">And that’s not all</span><h2>Two special co-hosts, <em>revealed soon</em></h2><p>An event planner and a venue stylist are joining us for the masterclass. We’ll unveil them one by one as we get closer to 30 January 2027. Follow <a class="inl" href="https://instagram.com/dearnaijabride" target="_blank" rel="noopener">@dearnaijabride</a> &amp; <a class="inl" href="https://instagram.com/miviaevents" target="_blank" rel="noopener">@miviaevents</a> on Instagram and all social media so you don’t miss the reveal.</p></div>
 <div class="envs">
 <div class="envc"><div class="env" aria-hidden="true"><div class="seal"><span>?</span></div></div><p class="kick">Co-host · Event planner</p><h3>Revealed soon</h3><p class="d">Bringing tips from real weddings on planning, timelines and vendors.</p></div>
 <div class="envc"><div class="env" aria-hidden="true"><div class="seal"><span>?</span></div></div><p class="kick">Co-host · Venue stylist</p><h3>Revealed soon</h3><p class="d">Sharing how to choose and style a venue that fits your vision.</p></div>
@@ -367,7 +372,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 </div></section>
 
 <section class="sec" id="faq"><div class="wrap faq">
-<div class="head"><span class="kick">Questions</span><h2>Brides often ask</h2><p>Can’t find your answer? Send us a message on Instagram <span data-insta>[@handle]</span>.</p></div>
+<div class="head"><span class="kick">Questions</span><h2>Brides often ask</h2><p>Can’t find your answer? Send us a message on Instagram <a class="inl" data-insta href="https://instagram.com/miviaevents" target="_blank" rel="noopener">@miviaevents</a>.</p></div>
 <div id="faqs"></div>
 </div></section>
 
@@ -379,7 +384,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 <a class="wa" data-link="whatsapp" href="#circle">Or join the free community on WhatsApp</a>
 </div></section>
 
-<footer><div class="wrap"><p>© <span id="yr">2026</span> Mivia Events · Dear Naija Bride is a programme by Mivia Events</p><p>Instagram <span data-insta>[@handle]</span> · <span data-email>[email]</span></p></div></footer>
+<footer><div class="wrap"><p>© <span id="yr">2026</span> Mivia Events · Dear Naija Bride is a programme by Mivia Events</p><p>Instagram <a class="inl" data-insta href="https://instagram.com/miviaevents" target="_blank" rel="noopener">@miviaevents</a> · <a class="inl" data-email href="mailto:miviaevents@gmail.com">miviaevents@gmail.com</a></p></div></footer>
 <div class="dock"><a class="btn" href="#seats">Grab your seat · <span class="cta-price">₦10,000</span></a></div>
 
 <script>
