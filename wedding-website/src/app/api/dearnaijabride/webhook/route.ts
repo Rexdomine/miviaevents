@@ -1,22 +1,16 @@
 // Dear Naija Bride: Paystack webhook. When a Bride Blueprint seat is paid,
-// emails the bride her Google Meet and Inner Circle links through Resend.
+// emails the bride her Google Meet and Inner Circle links (Gmail, or Resend).
 // Paystack calls this once per successful payment (and retries if it fails).
-// Set as environment variables on the host (never in the code):
-//   PAYSTACK_SECRET_KEY    sk_live_... (also used to check the webhook signature)
-//   RESEND_API_KEY         re_...
-//   DNB_EMAIL_FROM         e.g. Mivia Events <hello@miviaevents.com> (domain verified in Resend)
-//   DNB_EMAIL_REPLY_TO     optional, e.g. miviaevents@gmail.com
+// Environment variables: see src/lib/dnb.ts, plus
 //   DNB_ZOOM_LINK, DNB_INNER_CIRCLE_LINK  the private links
 //   DNB_SEAT_PRICES_NAIRA  optional, defaults to "10000,15000"
 
 import { createHmac, timingSafeEqual } from "node:crypto";
+import { esc, mailConfigured, sendMail, type Charge } from "@/lib/dnb";
 
 export const dynamic = "force-dynamic";
 
 const ok = () => new Response("ok", { status: 200 });
-
-const esc = (s: string) =>
-  s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c] as string);
 
 function signatureValid(raw: string, sig: string | null, key: string) {
   if (!sig) return false;
@@ -51,8 +45,6 @@ These links are for you only, so please don't share them.</p>
 
 export async function POST(request: Request) {
   const key = process.env.PAYSTACK_SECRET_KEY;
-  const resendKey = process.env.RESEND_API_KEY;
-  const from = process.env.DNB_EMAIL_FROM;
   if (!key) return new Response("not configured", { status: 500 });
 
   const raw = await request.text();
@@ -60,11 +52,6 @@ export async function POST(request: Request) {
     return new Response("bad signature", { status: 401 });
   }
 
-  type Charge = {
-    status?: string; currency?: string; amount?: number; reference?: string; id?: number;
-    metadata?: { referrer?: string } | null;
-    customer?: { email?: string; first_name?: string | null };
-  };
   let event: { event?: string; data?: Charge };
   try {
     event = JSON.parse(raw);
@@ -81,35 +68,25 @@ export async function POST(request: Request) {
   if (referrer && !referrer.includes("/pay/dnb-")) return ok();
 
   const to = String(t.customer?.email || "");
-  if (!resendKey || !from || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(to)) return ok();
+  if (!mailConfigured() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(to)) return ok();
 
   const name = String(t.customer?.first_name || "").trim().slice(0, 40);
   const zoom = process.env.DNB_ZOOM_LINK || "";
   const inner = process.env.DNB_INNER_CIRCLE_LINK || "";
 
-  const r = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: "Bearer " + resendKey,
-      "Content-Type": "application/json",
-      // Paystack can retry a webhook; this stops a second copy of the same email.
-      "Idempotency-Key": "dnb-" + String(t.reference || t.id),
-    },
-    body: JSON.stringify({
-      from,
-      to: [to],
-      reply_to: process.env.DNB_EMAIL_REPLY_TO || undefined,
-      subject: "Your Bride Blueprint seat is confirmed 🤍",
-      html: emailHtml(name, zoom, inner),
-      text:
-        `Your seat is confirmed${name ? ", " + name : ""}.\n\nThe Bride Blueprint, Saturday 30 January 2027, 11am WAT (10am UK), live on Google Meet.\n\n` +
-        (zoom ? `Google Meet link: ${zoom}\n` : "") +
-        (inner ? `Inner Circle on WhatsApp: ${inner}\n` : "") +
-        `\nThese links are for you only, so please don't share them.\n\nOlivia, Mivia Events`,
-    }),
-  }).catch(() => null);
+  const sent = await sendMail({
+    to,
+    key: "dnb-" + String(t.reference || t.id),
+    subject: "Your Bride Blueprint seat is confirmed 🤍",
+    html: emailHtml(name, zoom, inner),
+    text:
+      `Your seat is confirmed${name ? ", " + name : ""}.\n\nThe Bride Blueprint, Saturday 30 January 2027, 11am WAT (10am UK), live on Google Meet.\n\n` +
+      (zoom ? `Google Meet link: ${zoom}\n` : "") +
+      (inner ? `Inner Circle on WhatsApp: ${inner}\n` : "") +
+      `\nThese links are for you only, so please don't share them.\n\nOlivia, Mivia Events`,
+  });
 
   // A failed send returns 500 so Paystack retries later.
-  if (!r || (!r.ok && r.status !== 409)) return new Response("email failed", { status: 500 });
+  if (!sent) return new Response("email failed", { status: 500 });
   return ok();
 }

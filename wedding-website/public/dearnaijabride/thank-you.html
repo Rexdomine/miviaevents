@@ -34,6 +34,25 @@ p{margin:14px 0 0;color:var(--soft)}
 .sig{font-family:'Pinyon Script',cursive;font-size:32px;color:var(--rose);margin-top:22px;line-height:1}
 [hidden]{display:none!important}
 a.txt{color:var(--rosed)}
+.qz{margin:30px 0 0;padding:26px 22px 24px;background:#FCF3F0;border:1px solid var(--gline);text-align:left}
+.qz .kick{margin:0}
+.qz h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:25px;line-height:1.2;margin:8px 0 0}
+.qz>p{font-size:15px;margin:8px 0 6px}
+.qz fieldset{border:0;margin:0;padding:16px 0 0;min-width:0}
+.qz legend,.qz label.q{display:block;padding:0;font-size:15px;font-weight:500;color:var(--ink);line-height:1.4;margin-bottom:9px}
+.qz legend span,.qz label.q span{font-family:'Playfair Display',Georgia,serif;font-style:italic;color:var(--goldd);margin-right:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:8px 14px;border:1px solid var(--gline);background:var(--white);font-size:14px;line-height:1.3;color:var(--soft);border-radius:999px;transition:.2s}
+.chips input:checked+span{background:#CDA562;border-color:#CDA562;color:#2E2024;font-weight:500}
+.chips input:focus-visible+span{outline:2px solid var(--rose);outline-offset:2px}
+.qz textarea{width:100%;min-height:84px;padding:11px 13px;border:1px solid var(--gline);background:var(--white);font:300 15px/1.5 'Jost',Arial,sans-serif;color:var(--ink);border-radius:2px;resize:vertical}
+.qz textarea:focus{outline:2px solid rgba(181,103,122,.35);border-color:var(--rose)}
+.qz button{margin-top:20px;width:100%;cursor:pointer;font-family:inherit}
+.qz .err{color:#A33A4A;font-size:14px;margin:10px 0 0}
+.qz .done{text-align:center;padding:10px 0 4px}
+.qz .done h2{margin-top:4px}
 </style>
 </head>
 <body>
@@ -54,6 +73,21 @@ a.txt{color:var(--rosed)}
 <a class="btn" id="zoom" target="_blank" rel="noopener">Open the Google Meet link</a>
 <a class="btn line" id="ic" target="_blank" rel="noopener">Join the Inner Circle on WhatsApp</a>
 </div>
+<form class="qz" id="qz" novalidate>
+<p class="kick">Before the class · 2 minutes</p>
+<h2>Tell us about your wedding</h2>
+<p>Five quick questions, so Olivia can shape the Bride Blueprint around what you need most.</p>
+<fieldset><legend><span>1</span>Have you started planning your wedding?</legend>
+<div class="chips"><label><input type="radio" name="started" value="Yes"><span>Yes</span></label><label><input type="radio" name="started" value="Just started"><span>Just started</span></label><label><input type="radio" name="started" value="Not yet"><span>Not yet</span></label></div></fieldset>
+<fieldset><legend><span>2</span>What stage of planning are you currently at?</legend>
+<div class="chips"><label><input type="radio" name="stage" value="Just engaged"><span>Just engaged</span></label><label><input type="radio" name="stage" value="Setting a budget"><span>Setting a budget</span></label><label><input type="radio" name="stage" value="Finding a venue"><span>Finding a venue</span></label><label><input type="radio" name="stage" value="Booking vendors"><span>Booking vendors</span></label><label><input type="radio" name="stage" value="Final months"><span>Final months</span></label></div></fieldset>
+<fieldset><label class="q" for="q3"><span>3</span>What has been your biggest challenge?</label><textarea id="q3" name="challenge" maxlength="1500" placeholder="Tell us in a sentence or two"></textarea></fieldset>
+<fieldset><legend><span>4</span>Are you struggling with any of these? Tick all that apply.</legend>
+<div class="chips"><label><input type="checkbox" name="struggles" value="Budgeting"><span>Budgeting</span></label><label><input type="checkbox" name="struggles" value="Vendors"><span>Vendors</span></label><label><input type="checkbox" name="struggles" value="Coordination"><span>Coordination</span></label><label><input type="checkbox" name="struggles" value="Family expectations"><span>Family expectations</span></label></div></fieldset>
+<fieldset><label class="q" for="q5"><span>5</span>What is one thing you wish someone would explain about wedding planning?</label><textarea id="q5" name="wish" maxlength="1500" placeholder="Anything at all"></textarea></fieldset>
+<button class="btn" type="submit" id="qzBtn">Send my answers</button>
+<p class="err" id="qzErr" hidden></p>
+</form>
 <ol class="steps">
 <li><b>Save the Google Meet link.</b> Tap it on Saturday 30 January at 11am WAT (10am UK) to join the class.</li>
 <li><b>Join the Inner Circle.</b> We approve every request, so use the WhatsApp number you want us to recognise.</li>
@@ -91,6 +125,32 @@ a.txt{color:var(--rosed)}
     if (d.innerCircle) ic.href = d.innerCircle; else ic.hidden = true;
     show('ok');
   } catch (e) { show('bad'); }
+})();
+
+/* Questionnaire */
+(() => {
+  const f = document.getElementById('qz'), btn = document.getElementById('qzBtn'), err = document.getElementById('qzErr');
+  const q = new URLSearchParams(location.search), ref = q.get('reference') || q.get('trxref');
+  const key = 'dnbQz:' + ref;
+  const done = () => { f.innerHTML = '<div class="done"><p class="kick">Answers received</p><h2>Thank you 🤍</h2><p>Olivia reads every answer. See you on 30 January.</p></div>'; };
+  if (localStorage.getItem(key)) return done();
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault(); err.hidden = true;
+    const fd = new FormData(f), data = { reference: ref };
+    for (const k of ['started', 'stage', 'challenge', 'wish']) data[k] = (fd.get(k) || '').toString();
+    data.struggles = fd.getAll('struggles').map(String);
+    if (!data.started && !data.stage && !data.challenge && !data.wish && !data.struggles.length) { err.textContent = 'Please answer at least one question.'; err.hidden = false; return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    try {
+      const r = await fetch('/api/dearnaijabride/questionnaire', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+      const d = await r.json().catch(() => ({}));
+      if (d.ok) { localStorage.setItem(key, '1'); return done(); }
+      throw new Error(d.reason || 'failed');
+    } catch (x) {
+      err.textContent = 'We couldn’t send your answers just now. Please try again in a minute.'; err.hidden = false;
+      btn.disabled = false; btn.textContent = 'Send my answers';
+    }
+  });
 })();
 </script>
 </body>
