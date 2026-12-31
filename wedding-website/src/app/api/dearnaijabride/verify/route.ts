@@ -1,8 +1,8 @@
 // Dear Naija Bride: confirms a Paystack payment and, only if it is real and
-// paid in full, returns the private Zoom and Inner Circle links.
+// paid in full, returns the private Google Meet and Inner Circle links.
 // Set these as environment variables on the host (never in the code):
 //   PAYSTACK_SECRET_KEY  sk_live_...
-//   DNB_ZOOM_LINK        Zoom registration link for the masterclass
+//   DNB_ZOOM_LINK        Google Meet link for the class (name kept from the first setup)
 //   DNB_INNER_CIRCLE_LINK  Inner Circle WhatsApp group invite link
 //   DNB_MIN_AMOUNT_NAIRA optional, defaults to 10000 (the early-bird price)
 

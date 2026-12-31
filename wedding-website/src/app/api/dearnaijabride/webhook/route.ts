@@ -1,5 +1,5 @@
 // Dear Naija Bride: Paystack webhook. When a Bride Blueprint seat is paid,
-// emails the bride her Zoom and Inner Circle links through Resend.
+// emails the bride her Google Meet and Inner Circle links through Resend.
 // Paystack calls this once per successful payment (and retries if it fails).
 // Set as environment variables on the host (never in the code):
 //   PAYSTACK_SECRET_KEY    sk_live_... (also used to check the webhook signature)
@@ -37,8 +37,8 @@ function emailHtml(name: string, zoom: string, inner: string) {
 <p style="margin:0;font:italic 26px/1.2 Georgia,serif;color:#8E4A5A">Dear Naija Bride</p>
 <p style="margin:18px 0 0;font:600 11px/1 Arial,sans-serif;letter-spacing:.24em;color:#87602B;text-transform:uppercase">Payment received</p>
 <h1 style="margin:10px 0 0;font:500 28px/1.2 Georgia,serif">Your seat is confirmed${name ? ", " + esc(name) : ""}.</h1>
-<p style="margin:14px 0 24px;font:15px/1.6 Arial,sans-serif;color:#6B5458">Welcome to The Bride Blueprint, Saturday 30 January 2027, 11am WAT · 10am UK, live online.</p>
-${zoom ? btn(zoom, "Open the class link", true) : ""}
+<p style="margin:14px 0 24px;font:15px/1.6 Arial,sans-serif;color:#6B5458">Welcome to The Bride Blueprint, Saturday 30 January 2027, 11am WAT · 10am UK, live on Google Meet.</p>
+${zoom ? btn(zoom, "Open the Google Meet link", true) : ""}
 ${inner ? btn(inner, "Join the Inner Circle on WhatsApp", false) : ""}
 <p style="margin:22px 0 0;font:14px/1.6 Arial,sans-serif;color:#6B5458;text-align:left">
 <b style="color:#3B2A2F">Save this email.</b> Tap the class link on Saturday 30 January at 11am WAT (10am UK) to join.<br><br>
@@ -102,8 +102,8 @@ export async function POST(request: Request) {
       subject: "Your Bride Blueprint seat is confirmed 🤍",
       html: emailHtml(name, zoom, inner),
       text:
-        `Your seat is confirmed${name ? ", " + name : ""}.\n\nThe Bride Blueprint, Saturday 30 January 2027, 11am WAT (10am UK), live online.\n\n` +
-        (zoom ? `Class link: ${zoom}\n` : "") +
+        `Your seat is confirmed${name ? ", " + name : ""}.\n\nThe Bride Blueprint, Saturday 30 January 2027, 11am WAT (10am UK), live on Google Meet.\n\n` +
+        (zoom ? `Google Meet link: ${zoom}\n` : "") +
         (inner ? `Inner Circle on WhatsApp: ${inner}\n` : "") +
         `\nThese links are for you only, so please don't share them.\n\nOlivia, Mivia Events`,
     }),
