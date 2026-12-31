@@ -275,6 +275,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 .btn:has(.cta-eb){flex-wrap:wrap;row-gap:5px;padding-top:11px;padding-bottom:12px}
 .cta-eb{flex-basis:100%;text-align:center;font-size:10px;letter-spacing:.2em;font-weight:500;opacity:.8}
+#join{border:0;padding:0;max-width:440px;width:calc(100% - 32px);background:var(--white);color:var(--ink);box-shadow:0 30px 80px rgba(59,42,47,.25)}
+#join::backdrop{background:rgba(59,42,47,.45)}
+#join .in{margin:10px;border:1px solid var(--gline);padding:30px 24px 24px;text-align:center}
+#join .x{position:absolute;top:14px;right:16px;background:none;border:0;font-size:26px;line-height:1;color:var(--rosed);cursor:pointer}
+#join h3{font-size:28px;line-height:1.15;margin:8px 0 6px}
+#join .sub{margin:0 0 20px;font-size:15px;color:#6b5458}
+#join ol{list-style:none;margin:0 0 18px;padding:0;text-align:left}
+#join li{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+#join li:last-child{border-bottom:1px solid var(--line)}
+#join .n{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:'Playfair Display',Georgia,serif;font-style:italic;color:var(--goldd)}
+#join li.done .n{background:var(--gold);color:#2E2024;font-style:normal}
+#join .t{flex:1;font-size:15px;line-height:1.35}
+#join .t b{display:block;font-weight:500}
+#join .f{flex:none;padding:10px 14px;font-size:11px;letter-spacing:.16em}
+#join .go{width:100%}
+#join .go[aria-disabled="true"]{opacity:.45;pointer-events:none}
+#join .hint{margin:10px 0 0;font-size:13px;color:#8a7276}
 </style>
 </head>
 <body>
@@ -337,7 +354,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 </div>
 <div class="tier inner"><span class="tag">Seat holders only</span>
 <div class="bd"><p class="kick">Included with your seat</p><h3 class="foil">The Inner Circle</h3><p class="lede">Everything in the community, plus:</p>
-<ul><li>Weekly Q&amp;A with the Mivia team</li><li><span data-discount>[X]</span>% off Mivia’s planning packages</li><li>Exclusive vendor discounts</li><li>Class replay, templates &amp; planners</li><li>Brides planning alongside you</li></ul>
+<ul><li>Weekly Q&amp;A with the Mivia team</li><li><span data-discount>15</span>% off Mivia’s planning packages</li><li>Exclusive vendor discounts</li><li>Class replay, templates &amp; planners</li><li>Brides planning alongside you</li></ul>
 <a class="btn" href="#seats">Join the Inner Circle</a></div>
 </div>
 </div>
@@ -366,7 +383,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 </div></section>
 
 <section class="sec cohosts"><div class="wrap">
-<div class="head"><span class="kick">And that’s not all</span><h2>Two special co-hosts, <em>revealed soon</em></h2><p>An event planner and a venue stylist are joining us for the Bride Blueprint. We’ll unveil them one by one as we get closer to 30 January 2027. Follow <a class="inl" href="https://instagram.com/miviaevents" target="_blank" rel="noopener">@miviaevents</a> on Instagram and all social media so you don’t miss the reveal.</p></div>
+<div class="head"><span class="kick">And that’s not all</span><h2>Two special co-hosts, <em>revealed soon</em></h2><p>An event planner and a venue stylist are joining us for the Bride Blueprint. We’ll unveil them one by one as we get closer to 30 January 2027. Follow <a class="inl" href="https://instagram.com/dearnaijabride" target="_blank" rel="noopener">@dearnaijabride</a> &amp; <a class="inl" href="https://instagram.com/miviaevents" target="_blank" rel="noopener">@miviaevents</a> on Instagram and all social media so you don’t miss the reveal.</p></div>
 <div class="envs">
 <div class="envc"><div class="env" aria-hidden="true"><div class="seal"><span>?</span></div></div><p class="kick">Co-host · Event planner</p><h3>Revealed soon</h3><p class="d">Bringing tips from real weddings on planning, timelines and vendors.</p></div>
 <div class="envc"><div class="env" aria-hidden="true"><div class="seal"><span>?</span></div></div><p class="kick">Co-host · Venue stylist</p><h3>Revealed soon</h3><p class="d">Sharing how to choose and style a venue that fits your vision.</p></div>
@@ -374,7 +391,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 </div></section>
 
 <section class="sec" id="faq"><div class="wrap faq">
-<div class="head"><span class="kick">Questions</span><h2>Brides often ask</h2><p>Can’t find your answer? Send us a message on Instagram <a class="inl" data-insta href="https://instagram.com/miviaevents" target="_blank" rel="noopener">@miviaevents</a>.</p></div>
+<div class="head"><span class="kick">Questions</span><h2>Brides often ask</h2><p>Can’t find your answer? Send us a message on Instagram <a class="inl" href="https://instagram.com/dearnaijabride" target="_blank" rel="noopener">@dearnaijabride</a>.</p></div>
 <div id="faqs"></div>
 </div></section>
 
@@ -386,7 +403,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 <a class="wa" data-link="whatsapp" href="#circle">Or join the free community on WhatsApp</a>
 </div></section>
 
-<footer><div class="wrap"><p>© <span id="yr">2026</span> Mivia Events · Dear Naija Bride is a programme by Mivia Events</p><p>Instagram <a class="inl" data-insta href="https://instagram.com/miviaevents" target="_blank" rel="noopener">@miviaevents</a> · <a class="inl" data-email href="mailto:miviaevents@gmail.com">miviaevents@gmail.com</a></p></div></footer>
+<dialog id="join" aria-labelledby="joinT"><div class="in"><button class="x" type="button" aria-label="Close">×</button>
+<p class="kick">Free community</p><h3 id="joinT">Two quick follows, then you’re in</h3>
+<p class="sub">The free community is for brides who follow us on Instagram. Follow both pages, then join on WhatsApp.</p>
+<ol><li data-f="1"><span class="n">1</span><span class="t"><b>@dearnaijabride</b>Tips, reveals and bride stories</span><a class="btn line f" href="https://instagram.com/dearnaijabride" target="_blank" rel="noopener">Follow</a></li>
+<li data-f="2"><span class="n">2</span><span class="t"><b>@miviaevents</b>Our weddings and celebrations</span><a class="btn line f" href="https://instagram.com/miviaevents" target="_blank" rel="noopener">Follow</a></li></ol>
+<a class="btn go" id="joinGo" aria-disabled="true" target="_blank" rel="noopener">Join the community on WhatsApp</a>
+<p class="hint" id="joinHint">Tap both Follow buttons first.</p></div></dialog>
+<footer><div class="wrap"><p>© <span id="yr">2026</span> Mivia Events · Dear Naija Bride is a programme by Mivia Events</p><p>Instagram <a class="inl" href="https://instagram.com/dearnaijabride" target="_blank" rel="noopener">@dearnaijabride</a> · <a class="inl" data-insta href="https://instagram.com/miviaevents" target="_blank" rel="noopener">@miviaevents</a> · <a class="inl" data-email href="mailto:miviaevents@gmail.com">miviaevents@gmail.com</a></p></div></footer>
 <div class="dock"><a class="btn" href="#seats"><span class="cta-eb">Early bird · ends 7 Jan</span><span>Grab your seat · <span class="cta-price">₦10,000</span></span></a></div>
 
 <script>
@@ -397,7 +421,7 @@ const LINKS = {
   regular: 'https://paystack.shop/pay/dnb-regular',     // ₦15,000 seat
   whatsapp: 'https://chat.whatsapp.com/B9OMciuQ6557PRNqLW4xF9'     // free WhatsApp community (public)
 };
-const DISCOUNT = '';                       // e.g. '10' for 10% off planning packages
+const DISCOUNT = '15';                       // e.g. '10' for 10% off planning packages
 const INSTAGRAM = '@miviaevents';
 const EMAIL = 'miviaevents@gmail.com';
 /* ================================== */
@@ -429,7 +453,25 @@ document.getElementById('gifts').innerHTML = gifts.map(([t, d], n) => '<li><span
 document.getElementById('faqs').innerHTML = faqs.map(([q, a], n) => '<details' + (n === 0 ? ' open' : '') + '><summary>' + esc(q) + '</summary><p>' + esc(a) + '</p></details>').join('');
 const row = strip.map(s => '<span>' + esc(s) + '</span><i>·</i>').join('');
 document.getElementById('strip').innerHTML = row + row;
-for (const a of document.querySelectorAll('[data-link]')) { const u = LINKS[a.dataset.link]; if (u) { a.href = u; if (a.dataset.link === 'whatsapp') { a.target = '_blank'; a.rel = 'noopener'; } } }
+for (const a of document.querySelectorAll('[data-link]')) { const u = LINKS[a.dataset.link]; if (u && a.dataset.link !== 'whatsapp') a.href = u; }
+/* Free community: follow both Instagram pages, then the WhatsApp button unlocks */
+(() => {
+  const d = document.getElementById('join'), go = document.getElementById('joinGo'), hint = document.getElementById('joinHint');
+  if (!d || !LINKS.whatsapp) return;
+  go.href = LINKS.whatsapp;
+  const seen = new Set(JSON.parse(localStorage.getItem('dnbFollow') || '[]'));
+  const sync = () => {
+    for (const li of d.querySelectorAll('li[data-f]')) { const on = seen.has(li.dataset.f); li.classList.toggle('done', on); li.querySelector('a').textContent = on ? 'Followed ✓' : 'Follow'; }
+    const ok = seen.size >= 2; go.setAttribute('aria-disabled', ok ? 'false' : 'true'); hint.hidden = ok;
+  };
+  for (const li of d.querySelectorAll('li[data-f]')) li.querySelector('a').addEventListener('click', () => {
+    seen.add(li.dataset.f); localStorage.setItem('dnbFollow', JSON.stringify([...seen])); setTimeout(sync, 400);
+  });
+  for (const a of document.querySelectorAll('[data-link="whatsapp"]')) a.addEventListener('click', (e) => { e.preventDefault(); sync(); d.showModal(); });
+  d.querySelector('.x').addEventListener('click', () => d.close());
+  d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+  sync();
+})();
 if (DISCOUNT) for (const s of document.querySelectorAll('[data-discount]')) s.textContent = DISCOUNT;
 for (const s of document.querySelectorAll('[data-insta]')) s.textContent = INSTAGRAM || '[@handle]';
 for (const s of document.querySelectorAll('[data-email]')) s.textContent = EMAIL || '[email]';
