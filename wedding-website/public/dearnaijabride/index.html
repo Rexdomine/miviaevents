@@ -486,6 +486,7 @@ function prices(now) {
   r.classList.add('best'); r.querySelector('.btn').classList.remove('line');
   for (const p of document.querySelectorAll('.cta-price')) p.textContent = '₦15,000';
   for (const p of document.querySelectorAll('.cta-eb')) p.remove();
+  if (!sessionStorage.getItem('dnbClose')) { sessionStorage.setItem('dnbClose', '1'); fetch('/api/dearnaijabride/close-early', { method: 'POST' }).catch(() => {}); }
 }
 const cd = document.getElementById('cd'), lbl = document.getElementById('cdLabel');
 const pad = n => String(n).padStart(2, '0');
