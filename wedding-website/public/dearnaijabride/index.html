@@ -273,6 +273,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
   .dock{display:block}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.btn:has(.cta-eb){flex-wrap:wrap;row-gap:5px;padding-top:11px;padding-bottom:12px}
+.cta-eb{flex-basis:100%;text-align:center;font-size:10px;letter-spacing:.2em;font-weight:500;opacity:.8}
 </style>
 </head>
 <body>
@@ -289,7 +291,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 <h1><span class="script foil">Dear Naija Bride,</span><span class="big">breathe.</span><span class="rest">Here’s exactly where to start.</span></h1>
 <p class="lead">Know what to book, when to book it, and what can wait. A live online class, a planning toolkit and a community of brides planning alongside you.</p>
 <div class="when"><div><span>Date</span><b>Sat 30 Jan 2027</b></div><div><span>Time</span><b>12pm WAT · 11am UK</b></div><div><span>Where</span><b>Live on Zoom</b></div></div>
-<div class="ctas"><a class="btn" href="#seats">Grab your seat · <span class="cta-price">₦10,000</span></a><a class="btn line" href="#circle">Join the community</a></div>
+<div class="ctas"><a class="btn" href="#seats"><span class="cta-eb">Early bird · ends 7 Jan</span><span>Grab your seat · <span class="cta-price">₦10,000</span></span></a><a class="btn line" href="#circle">Join the community</a></div>
 <div class="count" aria-live="polite"><span class="lbl" id="cdLabel">Seats open in</span><span id="cd"></span></div>
 </div>
 <div class="visual">
@@ -385,7 +387,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 </div></section>
 
 <footer><div class="wrap"><p>© <span id="yr">2026</span> Mivia Events · Dear Naija Bride is a programme by Mivia Events</p><p>Instagram <a class="inl" data-insta href="https://instagram.com/miviaevents" target="_blank" rel="noopener">@miviaevents</a> · <a class="inl" data-email href="mailto:miviaevents@gmail.com">miviaevents@gmail.com</a></p></div></footer>
-<div class="dock"><a class="btn" href="#seats">Grab your seat · <span class="cta-price">₦10,000</span></a></div>
+<div class="dock"><a class="btn" href="#seats"><span class="cta-eb">Early bird · ends 7 Jan</span><span>Grab your seat · <span class="cta-price">₦10,000</span></span></a></div>
 
 <script>
 {
@@ -441,6 +443,7 @@ function prices(now) {
   const eb = e.querySelector('.btn'); eb.textContent = 'Early bird has ended'; eb.setAttribute('aria-disabled', 'true'); eb.removeAttribute('href');
   r.classList.add('best'); r.querySelector('.btn').classList.remove('line');
   for (const p of document.querySelectorAll('.cta-price')) p.textContent = '₦15,000';
+  for (const p of document.querySelectorAll('.cta-eb')) p.remove();
 }
 const cd = document.getElementById('cd'), lbl = document.getElementById('cdLabel');
 const pad = n => String(n).padStart(2, '0');
