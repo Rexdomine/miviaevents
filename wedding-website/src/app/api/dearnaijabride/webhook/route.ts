@@ -31,7 +31,7 @@ function emailHtml(name: string, zoom: string, inner: string) {
 <p style="margin:0;font:italic 26px/1.2 Georgia,serif;color:#8E4A5A">Dear Naija Bride</p>
 <p style="margin:18px 0 0;font:600 11px/1 Arial,sans-serif;letter-spacing:.24em;color:#87602B;text-transform:uppercase">Payment received</p>
 <h1 style="margin:10px 0 0;font:500 28px/1.2 Georgia,serif">Your seat is confirmed${name ? ", " + esc(name) : ""}.</h1>
-<p style="margin:14px 0 24px;font:15px/1.6 Arial,sans-serif;color:#6B5458">Welcome to The Bride Blueprint, Saturday 30 January 2027, 4pm WAT · 3pm UK · 10am ET, live on Google Meet.</p>
+<p style="margin:14px 0 24px;font:15px/1.6 Arial,sans-serif;color:#6B5458">Welcome to The Bride Blueprint 2.0, Saturday 30 January 2027, 4pm WAT · 3pm UK · 10am ET, live on Google Meet.</p>
 ${zoom ? btn(zoom, "Open the Google Meet link", true) : ""}
 ${inner ? btn(inner, "Join the Inner Circle on WhatsApp", false) : ""}
 <p style="margin:22px 0 0;font:14px/1.6 Arial,sans-serif;color:#6B5458;text-align:left">
@@ -77,10 +77,10 @@ export async function POST(request: Request) {
   const sent = await sendMail({
     to,
     key: "dnb-" + String(t.reference || t.id),
-    subject: "Your Bride Blueprint seat is confirmed 🤍",
+    subject: "Your Bride Blueprint 2.0 seat is confirmed 🤍",
     html: emailHtml(name, zoom, inner),
     text:
-      `Your seat is confirmed${name ? ", " + name : ""}.\n\nThe Bride Blueprint, Saturday 30 January 2027, 4pm WAT (3pm UK, 10am ET), live on Google Meet.\n\n` +
+      `Your seat is confirmed${name ? ", " + name : ""}.\n\nThe Bride Blueprint 2.0, Saturday 30 January 2027, 4pm WAT (3pm UK, 10am ET), live on Google Meet.\n\n` +
       (zoom ? `Google Meet link: ${zoom}\n` : "") +
       (inner ? `Inner Circle on WhatsApp: ${inner}\n` : "") +
       `\nThese links are for you only, so please don't share them.\n\nOlivia, Mivia Events`,
